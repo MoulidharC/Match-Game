@@ -1,0 +1,57 @@
+
+
+.score-board-container {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+  color: #ffffff;
+  padding: 24px;
+  text-align: center;
+}
+
+.trophy {
+  width: 200px;
+  margin-bottom: 24px;
+}
+
+.score-text {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.display-score {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.play-again-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fec653;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.play-again-btn img {
+  height: 20px;
+}
+
+@media screen and (max-width: 576px) {
+  .trophy {
+    width: 150px;
+  }
+
+  .display-score {
+    font-size: 36px;
+  }
+}

@@ -1,0 +1,31 @@
+.img-list-container {
+  list-style-type: none;
+}
+
+.img-btn {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+}
+
+.thumbnail-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.img-btn:hover .thumbnail-img {
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Responsive */
+@media screen and (max-width: 576px) {
+  .thumbnail-img {
+    width: 80px;
+    height: 80px;
+  }
+}
